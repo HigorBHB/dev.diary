@@ -1,0 +1,11 @@
+# Dev Diary — Higor Bertolo
+
+Diário de desenvolvimento: todo dia, uma entrada curta com o que eu estudei, construí ou corrigi.
+
+- Desenvolvedor Full Stack, Jaraguá do Sul (SC)
+- Professor de programação e COO na SPARK Technology & Innovation
+- Projetos: [dispenser-argus](https://github.com/HigorBHB/dispenser-argus) e [futbas-fire-coach](https://github.com/HigorBHB/futbas-fire-coach)
+
+## Entradas
+
+- [2026-12-05](entries/2026-12-05.md) — Publicação dos dois projetos no GitHub
