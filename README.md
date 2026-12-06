@@ -9,3 +9,4 @@ Diário de desenvolvimento: todo dia, uma entrada curta com o que eu estudei, co
 ## Entradas
 
 - [2026-12-05](entries/2026-12-05.md) — Publicação dos dois projetos no GitHub
+- [2026-12-06](entries/2026-12-06.md) — Candidaturas no Trabalha Brasil (Opera e Geo Vendas)
