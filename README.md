@@ -14,3 +14,4 @@ Diário de desenvolvimento: todo dia, uma entrada curta com o que eu estudei, co
 - [2026-12-08](entries/2026-12-08.md) — Verificação do LinkedIn para a Malwee e limpa no Gmail e Outlook
 - [2026-12-09](entries/2026-12-09.md) — Conferência na Gupy e bootcamp no GitHub privado
 - [2026-12-10](entries/2026-12-10.md) — Vagas júnior, BIP Brasil e currículos na Gupy e InfoJobs
+- [2026-12-11](entries/2026-12-11.md) — Agricopel e novas candidaturas no Indeed
